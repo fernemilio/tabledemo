@@ -13,7 +13,7 @@ public class DatabaseConnections {
 
     private static final String URL = "jdbc:mysql://localhost:3306/school"; 
     private static final String username = "root";
-    private static final String password = "mainfolkdevil";
+    private static final String password = "";
 
     public static Connection getConnection() throws SQLException{
         Connection conn = DriverManager.getConnection(URL, username, password);
